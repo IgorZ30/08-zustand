@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title: `${tag} notes | NoteHub`,
       description: `List of ${tag} notes`,
-      url: `https://08-zustand-gamma-gold.vercel.app/notes/filter/${slug[0]}}`,
+      url: `https://08-zustand-gamma-gold.vercel.app/notes/filter/${slug[0]}`,
       images: ["https://ac.goit.global/fullstack/react/notehub-og-meta.jpg"],
     },
   };

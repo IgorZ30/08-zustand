@@ -19,7 +19,10 @@ export const metadata: Metadata = {
     title: "NoteHub",
     description:
       "A simple and efficient application for managing personal notes",
-    images: ["https://ac.goit.global/fullstack/react/notehub-og-meta.jpg"],
+    url: "https://08-zustand-gamma-gold.vercel.app",
+    images: [
+      { url: "https://ac.goit.global/fullstack/react/notehub-og-meta.jpg" },
+    ],
   },
 };
 
